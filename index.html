@@ -128,7 +128,7 @@
             background: rgba(250, 247, 242, 0.95);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(197, 160, 89, 0.2);
-            padding: 15px 0;
+            padding: 10px 0;
             transition: var(--transition);
         }
 
@@ -138,26 +138,16 @@
             align-items: center;
         }
 
-        /* Text Logo matching the IG profile */
+        /* Updated Logo CSS */
         .logo {
             display: flex;
-            flex-direction: column;
-            line-height: 1.1;
+            align-items: center;
         }
-        .logo .top-text {
-            font-family: var(--font-heading);
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: var(--text-dark);
-            letter-spacing: 1px;
-        }
-        .logo .bottom-text {
-            font-family: var(--font-body);
-            font-size: 0.7rem;
-            font-weight: 600;
-            color: var(--gold);
-            letter-spacing: 4px;
-            text-transform: uppercase;
+        .logo img {
+            height: 65px;
+            width: auto;
+            object-fit: contain;
+            mix-blend-mode: multiply; /* Helps blend white background with cream */
         }
 
         .nav-links {
@@ -447,7 +437,8 @@
            ================================================================ */
         .final-cta {
             padding: 100px 0;
-            background: linear-gradient(rgba(250, 247, 242, 0.85), rgba(250, 247, 242, 0.85)), url('https://images.unsplash.com/photo-1620613106030-46a7f0a86b86?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover fixed;
+            /* Using image 73 for the background */
+            background: linear-gradient(rgba(250, 247, 242, 0.85), rgba(250, 247, 242, 0.85)), url('https://designer-raw-materials.faizkhan765644.workers.dev/image%2073.jpg') center/cover fixed;
             text-align: center;
         }
         .final-cta .container { display: flex; flex-direction: column; align-items: center; gap: 20px; }
@@ -463,8 +454,17 @@
         .footer { background-color: #2A1F19; color: #D1C8C2; padding: 70px 0 20px; font-size: 0.9rem; }
         .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 50px; }
         
-        .footer-brand .logo { margin-bottom: 15px; }
-        .footer-brand .top-text { color: var(--white); }
+        /* Updated Footer Logo */
+        .footer-brand .logo {
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .footer-brand .logo img {
+            height: 65px;
+            width: auto;
+            object-fit: contain;
+        }
+
         .footer-brand p { color: #9A8A83; max-width: 250px; margin-bottom: 20px; }
         
         .footer-social { display: flex; gap: 15px; }
@@ -510,6 +510,8 @@
             .nav-links { display: none; }
             .header-inner { justify-content: space-between; }
             
+            .logo img { height: 50px; } /* Smaller on mobile */
+            
             .hero h1 { font-size: 2.8rem; }
             .section-title { font-size: 2rem; }
             .final-cta h2 { font-size: 2.2rem; }
@@ -523,7 +525,7 @@
             .btn { width: 100%; }
             
             .footer-grid { grid-template-columns: 1fr; text-align: center; }
-            .footer-brand .logo { align-items: center; }
+            .footer-brand .logo { display: flex; justify-content: center; }
             .footer-brand p { margin: 0 auto 20px; }
             .footer-social { justify-content: center; }
             .footer-contact p { justify-content: center; }
@@ -543,10 +545,9 @@
     <!-- HEADER -->
     <header class="header">
         <div class="container header-inner">
-            <!-- Elegant Text Logo matching the IG profile -->
+            <!-- Updated Logo Image -->
             <a href="#" class="logo">
-                <span class="top-text">DESIGNER</span>
-                <span class="bottom-text">RAW MATERIALS</span>
+                <img src="https://designer-raw-materials.faizkhan765644.workers.dev/designer%20raw.jpg" alt="Designer Raw Materials Logo">
             </a>
 
             <ul class="nav-links">
@@ -576,8 +577,8 @@
                 </div>
             </div>
             <div class="hero-image">
-                <!-- Using a high-quality fabric texture image -->
-                <img src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Fabric Texture">
+                <!-- Image 71 -->
+                <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2071.jpg" alt="Luxury Fabric Texture">
                 <div class="floating-tag">
                     <i class="fa-solid fa-globe"></i>
                     <div><p>Shipping Worldwide</p></div>
@@ -617,7 +618,8 @@
         <div class="container">
             <div class="craft-image-block">
                 <div class="craft-image-wrapper">
-                    <img src="https://images.unsplash.com/photo-1583391733958-6d4d0845133e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Intricate Embroidery Detail">
+                    <!-- Image 72 -->
+                    <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2072.jpg" alt="Intricate Embroidery Detail">
                 </div>
                 <div class="craft-testimonial">
                     <blockquote>“The quality of the raw materials is exceptional. Perfect for my boutique!”</blockquote>
@@ -664,10 +666,10 @@
             <p class="section-subtitle">From everyday elegance to celebration-ready glamour.</p>
             
             <div class="grid-4">
-                <!-- Collection 1 -->
+                <!-- Collection 1 (Image 71) -->
                 <div class="collection-card">
                     <div class="card-img">
-                        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Embroidered Fabrics">
+                        <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2071.jpg" alt="Embroidered Fabrics">
                     </div>
                     <div class="card-content">
                         <h3>Embroidered Materials</h3>
@@ -676,10 +678,10 @@
                     </div>
                 </div>
 
-                <!-- Collection 2 -->
+                <!-- Collection 2 (Image 72) -->
                 <div class="collection-card">
                     <div class="card-img">
-                        <img src="https://images.unsplash.com/photo-1620613106030-46a7f0a86b86?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pure Silk">
+                        <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2072.jpg" alt="Pure Silk">
                     </div>
                     <div class="card-content">
                         <h3>Pure Silk & Satin</h3>
@@ -688,10 +690,10 @@
                     </div>
                 </div>
 
-                <!-- Collection 3 -->
+                <!-- Collection 3 (Image 73) -->
                 <div class="collection-card">
                     <div class="card-img">
-                        <img src="https://images.unsplash.com/photo-1610030469983-98e550d615ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sequins & Shimmer">
+                        <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2073.jpg" alt="Sequins & Shimmer">
                     </div>
                     <div class="card-content">
                         <h3>Sequins & Shimmer</h3>
@@ -700,10 +702,10 @@
                     </div>
                 </div>
 
-                <!-- Collection 4 -->
+                <!-- Collection 4 (Image 74) -->
                 <div class="collection-card">
                     <div class="card-img">
-                        <img src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom Drapes">
+                        <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2074.jpg" alt="Custom Drapes">
                     </div>
                     <div class="card-content">
                         <h3>Custom Materials</h3>
@@ -726,11 +728,11 @@
             </div>
 
             <div class="product-grid">
-                <!-- Product 1 (Requested exactly) -->
+                <!-- Product 1 (Image 71) -->
                 <div class="product-card">
                     <div class="product-image">
                         <a href="https://wa.me/919667340459">
-                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d615ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mysore Silk Crepe" loading="lazy" />
+                            <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2071.jpg" alt="Mysore Silk Crepe" loading="lazy" />
                         </a>
                         <span class="tag">Bestseller</span>
                         <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
@@ -752,11 +754,11 @@
                     </div>
                 </div>
 
-                <!-- Product 2 -->
+                <!-- Product 2 (Image 72) -->
                 <div class="product-card">
                     <div class="product-image">
                         <a href="https://wa.me/919667340459">
-                            <img src="https://images.unsplash.com/photo-1583391733958-6d4d0845133e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Embroidered Net" loading="lazy" />
+                            <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2072.jpg" alt="Embroidered Net" loading="lazy" />
                         </a>
                         <span class="tag">New</span>
                         <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
@@ -778,11 +780,11 @@
                     </div>
                 </div>
 
-                <!-- Product 3 -->
+                <!-- Product 3 (Image 73) -->
                 <div class="product-card">
                     <div class="product-image">
                         <a href="https://wa.me/919667340459">
-                            <img src="https://images.unsplash.com/photo-1620613106030-46a7f0a86b86?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Georgette Shimmer" loading="lazy" />
+                            <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2073.jpg" alt="Georgette Shimmer" loading="lazy" />
                         </a>
                         <span class="tag">Top Rated</span>
                         <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
@@ -804,11 +806,11 @@
                     </div>
                 </div>
 
-                <!-- Product 4 -->
+                <!-- Product 4 (Image 74) -->
                 <div class="product-card">
                     <div class="product-image">
                         <a href="https://wa.me/919667340459">
-                            <img src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tussar Silk" loading="lazy" />
+                            <img src="https://designer-raw-materials.faizkhan765644.workers.dev/image%2074.jpg" alt="Tussar Silk" loading="lazy" />
                         </a>
                         <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
                     </div>
@@ -912,10 +914,10 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <div class="logo">
-                        <span class="top-text">DESIGNER</span>
-                        <span class="bottom-text">RAW MATERIALS</span>
-                    </div>
+                    <!-- Updated Footer Logo -->
+                    <a href="#" class="logo">
+                        <img src="https://designer-raw-materials.faizkhan765644.workers.dev/designer%20raw.jpg" alt="Designer Raw Materials Logo">
+                    </a>
                     <p>Luxury Partywear Fabrics | Wholesale/Retail | Custom Bulk Orders. Bringing premium materials to your doorstep.</p>
                     <div class="footer-social">
                         <a href="https://www.instagram.com/designer_rawmaterials/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
